@@ -1,1 +1,1 @@
-Welcome to the hackerspace wiki!
+Welcome to the makerspace wiki!
